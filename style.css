@@ -370,8 +370,8 @@ body {
     border-color: rgba(244, 114, 182, 0.5);
 }
 
-/* TikTok: компактний горизонтальний рядок, щоб не було скролу */
-.tt {
+/* Viber: компактний горизонтальний рядок, щоб не було скролу */
+.vb {
     grid-column: span 2;
     flex-direction: row;
     align-items: center;
@@ -381,21 +381,42 @@ body {
     padding: 12px 20px;
 }
 
-.tt .social-header {
+.vb .social-header {
     display: contents;
 }
 
-.tt .icon-box {
+.vb .icon-box {
     order: 1;
     flex-shrink: 0;
 }
 
-.tt > div:last-child {
+.vb > div:last-child {
     order: 2;
     flex: 1;
 }
 
-.tt .arrow {
+.vb .arrow {
+    order: 3;
+}
+
+.vb .social-name {
+    margin-top: 0;
+}
+
+/* TikTok: звичайна квадратна плитка */
+.tt .icon-box {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.14);
+    box-shadow:
+        -2px -2px 0 rgba(37, 244, 238, 0.7),
+        2px 2px 0 rgba(254, 44, 85, 0.7);
+}
+
+.tt:hover {
+    border-color: rgba(37, 244, 238, 0.5);
+}
+
+.arrow {
     order: 3;
 }
 
